@@ -11,6 +11,7 @@ import ConditionalRendering3 from "./conditional rendering/ConditionalRendering3
 import JsxRules from "./jsx/JsxRules"
 import JsxRules2 from "./jsx/JsxRules2.jsx"
 import ListRendering1 from "./list rendering/ListRendering1.jsx"
+import Users from "./list rendering/Users.jsx"
 
 function App(){
   return (
@@ -28,7 +29,8 @@ function App(){
     {/* <ConditionalRendering2/> */}
     {/* <ConditionalRendering3/> */}
     {/* <ListRendering1/> */}
-    <Bootstrap1/>
+    {/* <Bootstrap1/> */}
+    <Users/>
 
      </>
   )
