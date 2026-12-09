@@ -1,5 +1,6 @@
 // import ClassBased from "./ClassBased";
 
+import Bootstrap1 from "./bootstrap/Bootstrap1.jsx"
 import AboutPage from "./compoenent based architechture/AboutPage.jsx"
 import ContactPage from "./compoenent based architechture/ContactPage"
 import HomePage from "./compoenent based architechture/HomePage"
@@ -9,6 +10,7 @@ import ConditionalRendering2 from "./conditional rendering/ConditionalRendering2
 import ConditionalRendering3 from "./conditional rendering/ConditionalRendering3.jsx"
 import JsxRules from "./jsx/JsxRules"
 import JsxRules2 from "./jsx/JsxRules2.jsx"
+import ListRendering1 from "./list rendering/ListRendering1.jsx"
 
 function App(){
   return (
@@ -24,7 +26,9 @@ function App(){
     {/* <JsxRules2/> */}
     {/* <ConditionalRendering1/> */}
     {/* <ConditionalRendering2/> */}
-    <ConditionalRendering3/>
+    {/* <ConditionalRendering3/> */}
+    {/* <ListRendering1/> */}
+    <Bootstrap1/>
 
      </>
   )
