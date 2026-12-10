@@ -17,6 +17,8 @@ import ParentComponent2 from "./props/ParentComponent2.jsx"
 import ParentComponent3 from "./props/ParentComponent3.jsx"
 import ParentComponent4 from "./props/ParentComponent4.jsx"
 import Reusability from "./props/Reusability.jsx"
+import CounterApplication from "./state/CounterApplication.jsx"
+import ToggleFunctionality from "./state/ToggleFunctionality.jsx"
 
 function App(){
   return (
@@ -40,7 +42,9 @@ function App(){
     {/* <ParentComponent2/> */}
     {/* <ParentComponent3/> */}
     {/* <Reusability/> */}
-    <ParentComponent4/>
+    {/* <ParentComponent4/> */}
+    {/* <CounterApplication/> */}
+    <ToggleFunctionality/>
 
      </>
   )
