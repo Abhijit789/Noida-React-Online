@@ -18,6 +18,7 @@ import ParentComponent3 from "./props/ParentComponent3.jsx"
 import ParentComponent4 from "./props/ParentComponent4.jsx"
 import Reusability from "./props/Reusability.jsx"
 import CounterApplication from "./state/CounterApplication.jsx"
+import MenuCard from "./state/MenuCard.jsx"
 import ToggleFunctionality from "./state/ToggleFunctionality.jsx"
 import UserProfile from "./state/UserProfile.jsx"
 
@@ -46,7 +47,8 @@ function App(){
     {/* <ParentComponent4/> */}
     {/* <CounterApplication/> */}
     {/* <ToggleFunctionality/> */}
-    <UserProfile/>
+    {/* <UserProfile/> */}
+    <MenuCard/>
 
      </>
   )
