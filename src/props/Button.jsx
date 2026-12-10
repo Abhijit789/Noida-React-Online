@@ -1,5 +1,5 @@
 
-function Button({className,btnText,...props}) {
+function Button({className,btnText,handleClick,...props}) {
     console.log(className);
     console.log(btnText);
     console.log(props);
@@ -8,7 +8,7 @@ function Button({className,btnText,...props}) {
     
   return (
     <>
-    <button className={className} {...props}>{btnText}</button>
+    <button className={className} {...props} onClick={handleClick}>{btnText}</button>
     </>
   )
 }

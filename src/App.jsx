@@ -15,6 +15,7 @@ import Users from "./list rendering/Users.jsx"
 import ParentComponent from "./props/ParentComponent.jsx"
 import ParentComponent2 from "./props/ParentComponent2.jsx"
 import ParentComponent3 from "./props/ParentComponent3.jsx"
+import ParentComponent4 from "./props/ParentComponent4.jsx"
 import Reusability from "./props/Reusability.jsx"
 
 function App(){
@@ -34,11 +35,12 @@ function App(){
     {/* <ConditionalRendering3/> */}
     {/* <ListRendering1/> */}
     {/* <Bootstrap1/> */}
-    <Users/>
+    {/* <Users/> */}
     {/* <ParentComponent/> */}
     {/* <ParentComponent2/> */}
     {/* <ParentComponent3/> */}
     {/* <Reusability/> */}
+    <ParentComponent4/>
 
      </>
   )
