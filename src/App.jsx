@@ -19,6 +19,7 @@ import ParentComponent4 from "./props/ParentComponent4.jsx"
 import Reusability from "./props/Reusability.jsx"
 import CounterApplication from "./state/CounterApplication.jsx"
 import ToggleFunctionality from "./state/ToggleFunctionality.jsx"
+import UserProfile from "./state/UserProfile.jsx"
 
 function App(){
   return (
@@ -44,7 +45,8 @@ function App(){
     {/* <Reusability/> */}
     {/* <ParentComponent4/> */}
     {/* <CounterApplication/> */}
-    <ToggleFunctionality/>
+    {/* <ToggleFunctionality/> */}
+    <UserProfile/>
 
      </>
   )
