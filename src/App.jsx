@@ -12,6 +12,10 @@ import JsxRules from "./jsx/JsxRules"
 import JsxRules2 from "./jsx/JsxRules2.jsx"
 import ListRendering1 from "./list rendering/ListRendering1.jsx"
 import Users from "./list rendering/Users.jsx"
+import ParentComponent from "./props/ParentComponent.jsx"
+import ParentComponent2 from "./props/ParentComponent2.jsx"
+import ParentComponent3 from "./props/ParentComponent3.jsx"
+import Reusability from "./props/Reusability.jsx"
 
 function App(){
   return (
@@ -31,6 +35,10 @@ function App(){
     {/* <ListRendering1/> */}
     {/* <Bootstrap1/> */}
     <Users/>
+    {/* <ParentComponent/> */}
+    {/* <ParentComponent2/> */}
+    {/* <ParentComponent3/> */}
+    {/* <Reusability/> */}
 
      </>
   )
