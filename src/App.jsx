@@ -5,6 +5,9 @@ import AboutPage from "./compoenent based architechture/AboutPage.jsx"
 import ContactPage from "./compoenent based architechture/ContactPage"
 import HomePage from "./compoenent based architechture/HomePage"
 import Navbar from "./compoenent based architechture/Navbar.jsx"
+import ComponentLifeCycle1 from "./component life cycle/ComponentLifeCycle1.jsx"
+import ComponentLifeCycle2 from "./component life cycle/ComponentLifeCycle2.jsx"
+import ComponentLifeCycle3 from "./component life cycle/ComponentLifeCycle3.jsx"
 import ConditionalRendering1 from "./conditional rendering/ConditionalRendering1.jsx"
 import ConditionalRendering2 from "./conditional rendering/ConditionalRendering2.jsx"
 import ConditionalRendering3 from "./conditional rendering/ConditionalRendering3.jsx"
@@ -48,7 +51,10 @@ function App(){
     {/* <CounterApplication/> */}
     {/* <ToggleFunctionality/> */}
     {/* <UserProfile/> */}
-    <MenuCard/>
+    {/* <MenuCard/> */}
+    {/* <ComponentLifeCycle1/> */}
+    {/* <ComponentLifeCycle2/> */}
+    <ComponentLifeCycle3/>
 
      </>
   )
